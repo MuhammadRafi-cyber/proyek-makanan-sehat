@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartChef AI - Healthy & Quick Recipes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <div class="content-wrapper">
+            <header>
+                <h1 class="title">SmartChef AI - Healthy & Quick Recipes</h1>
+                <p class="subtitle">Discover fresh and wholesome recipes in seconds using the ingredients you already have at home.</p>
+            </header>
+
+            <div class="input-card">
+                <div class="input-group">
+                    <label for="ingredientsInput">Ingredients</label>
+                    <input type="text" id="ingredientsInput" placeholder="e.g., chicken, broccoli, garlic">
+                </div>
+                
+                <div class="input-group">
+                    <label for="preferenceSelect">Dietary Preference</label>
+                    <select id="preferenceSelect">
+                        <option value="normal">Normal</option>
+                        <option value="vegan">Vegan</option>
+                        <option value="vegetarian">Vegetarian</option>
+                        <option value="low calorie">Low Calorie</option>
+                        <option value="gluten free">Gluten Free</option>
+                    </select>
+                </div>
+                
+                <button id="getRecipeBtn" class="primary-btn">Get Recipe</button>
+            </div>
+            
+            <div id="loading" class="hidden loading-spinner"></div>
+            <div id="error" class="hidden error-message">Sorry, an error occurred. Please try again later.</div>
+            
+            <div id="resepResult" class="hidden result-card">
+                <img id="recipeImage" class="food-image" src="" alt="Recipe Illustration">
+                <div class="recipe-content">
+                    <h2 id="recipeTitle"></h2>
+                    <p id="recipeDescription" class="recipe-description"></p>
+                    
+                    <h3>Ingredients:</h3>
+                    <ul id="ingredientsList" class="recipe-list-bahan"></ul>
+                    
+                    <h3>Instructions:</h3>
+                    <ol id="instructionsList" class="recipe-list-langkah"></ol>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
